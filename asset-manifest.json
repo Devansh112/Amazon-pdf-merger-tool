@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Amazon-pdf-merger-tool/static/css/main.f855e6bc.css",
+    "main.js": "/Amazon-pdf-merger-tool/static/js/main.60795574.js",
+    "static/js/453.1b79e481.chunk.js": "/Amazon-pdf-merger-tool/static/js/453.1b79e481.chunk.js",
+    "index.html": "/Amazon-pdf-merger-tool/index.html",
+    "main.f855e6bc.css.map": "/Amazon-pdf-merger-tool/static/css/main.f855e6bc.css.map",
+    "main.60795574.js.map": "/Amazon-pdf-merger-tool/static/js/main.60795574.js.map",
+    "453.1b79e481.chunk.js.map": "/Amazon-pdf-merger-tool/static/js/453.1b79e481.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.60795574.js"
+  ]
+}
